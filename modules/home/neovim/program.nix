@@ -37,7 +37,16 @@
       vtsls
       dockerfile-language-server
       docker-compose-language-service
-      hadolint
+      # shortcut: spdx/language-docker version bounds reject nixpkgs' GHC 9.12 libs, so they are
+      # relaxed here; go back to plain `hadolint` once it builds on nixpkgs again
+      (haskell.lib.justStaticExecutables (
+        haskellPackages.override {
+          overrides = _: super: {
+            spdx = haskell.lib.doJailbreak super.spdx;
+            language-docker = haskell.lib.doJailbreak super.language-docker;
+          };
+        }
+      ).hadolint)
       vscode-langservers-extracted # jsonls
       yaml-language-server
       taplo
