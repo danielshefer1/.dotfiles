@@ -72,11 +72,11 @@
         "xwayland-satellite-unstable": "xwayland-satellite-unstable"
       },
       "locked": {
-        "lastModified": 1796297520,
-        "narHash": "sha256-MJWNC1JYhvNMY/rNtN6zswL6Sp6LueCbyVulNOSTtqs=",
+        "lastModified": 1796298968,
+        "narHash": "sha256-Yo6wmxJ+VUcZlqoOoUuerEQR5kbY4JkNsVZE8DsTGko=",
         "owner": "epireyn",
         "repo": "niri-flake",
-        "rev": "d4088cef6c48f4a47c289c76a922a75ae380b812",
+        "rev": "5d99a34b5eb37d0f572e770f7e4cf11abdc85cd2",
         "type": "github"
       },
       "original": {
@@ -214,11 +214,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796298675,
-        "narHash": "sha256-o89DPdHwMVGJR03VoPbKLXPgESz/q+Pzy8IOEpQtTks=",
+        "lastModified": 1796299440,
+        "narHash": "sha256-3IUfTFp9GVI5V+Y2gYnf6g6BHIFbsD/UUMrL9k9akbI=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "354d754e8c5e34f0b5986c8e14da15a7a2323362",
+        "rev": "9821af4a51d325820278cea57a6bf621478b2353",
         "type": "github"
       },
       "original": {
