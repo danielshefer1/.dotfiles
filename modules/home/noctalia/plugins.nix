@@ -17,6 +17,8 @@
       flake_dir = "/home/daniels/.dotfiles";
       update_command = "nix flake update --flake /home/daniels/.dotfiles/ && nix-git-rebuild";
       check_flatpak = false;
+      # Path only: the token is a secret and must stay out of the Nix store (create it per the plugin README)
+      github_token_file = "~/.config/noctalia-nixos-updates/github-token";
     };
   };
 }
