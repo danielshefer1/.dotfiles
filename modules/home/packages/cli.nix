@@ -15,5 +15,6 @@
     graphify
     iw
     pciutils
+    ethtool
   ];
 }
