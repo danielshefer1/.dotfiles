@@ -13,5 +13,6 @@
     fastfetch
     nixos-facter
     graphify
+    iw
   ];
 }
