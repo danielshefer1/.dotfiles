@@ -14,5 +14,6 @@
     nixos-facter
     graphify
     iw
+    pciutils
   ];
 }
