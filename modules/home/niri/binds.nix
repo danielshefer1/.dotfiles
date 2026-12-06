@@ -51,6 +51,33 @@
       "session"
     ];
 
+    # Media keys (AL80 knob)
+    "XF86AudioRaiseVolume" = {
+      allow-when-locked = true;
+      action.spawn = [
+        "noctalia"
+        "msg"
+        "volume-up"
+      ];
+    };
+    "XF86AudioLowerVolume" = {
+      allow-when-locked = true;
+      action.spawn = [
+        "noctalia"
+        "msg"
+        "volume-down"
+      ];
+    };
+    "XF86AudioPlay" = {
+      allow-when-locked = true;
+      action.spawn = [
+        "noctalia"
+        "msg"
+        "media"
+        "toggle"
+      ];
+    };
+
     # Screenshots
     "Print".action.spawn = [
       "noctalia"
