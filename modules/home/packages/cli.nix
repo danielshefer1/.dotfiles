@@ -16,5 +16,6 @@
     iw
     pciutils
     ethtool
+    gtk4
   ];
 }
