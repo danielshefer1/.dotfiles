@@ -5,7 +5,7 @@ pkgs.rustPlatform.buildRustPackage {
   pname = "localsend-controller";
   # shortcut: pinned to the plugin's 1.5.0 commit; the plugin rejects a controller older than its bundled
   # Cargo.toml, so bump rev, version and both hashes when the panel says the controller is outdated.
-  version = "2.5.0";
+  version = "2.5.1";
 
   src = pkgs.fetchFromGitHub {
     owner = "noctalia-dev";
