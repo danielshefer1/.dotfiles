@@ -17,5 +17,6 @@
     pciutils
     ethtool
     gtk4
+    ntfs3g
   ];
 }
