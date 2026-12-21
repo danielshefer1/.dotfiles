@@ -2,7 +2,7 @@
 
 let
   # PyGObject + GTK 4 for apps that use system python3 (e.g. ViceLauncher AppImage).
-  # GI_TYPELIB_PATH is baked into the wrapper so it works from any shell or launcher.
+  # The GTK paths are baked into the wrapper so it works from any shell or launcher.
   python = pkgs.python3.buildEnv.override {
     extraLibs = [ pkgs.python3Packages.pygobject3 ];
     makeWrapperArgs = [
@@ -10,6 +10,8 @@ let
       (lib.makeSearchPathOutput "out" "lib/girepository-1.0" (with pkgs; [
         gtk4 gdk-pixbuf pango graphene harfbuzz gobject-introspection glib
       ]))
+      # GTK aborts when it opens a file dialog without its GSettings schemas
+      "--prefix" "GSETTINGS_SCHEMA_DIR" ":" (pkgs.glib.getSchemaPath pkgs.gtk4)
     ];
   };
 in
