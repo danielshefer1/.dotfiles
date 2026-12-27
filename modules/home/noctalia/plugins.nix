@@ -11,6 +11,8 @@
       "dmopp/nixos-updates"
       "0rgl/localsend-plus"
       "noctalia/bitwarden"
+      "noctalia/screen_recorder"
+      "noctalia/translator"
     ];
 
     plugin_settings."dmopp/nixos-updates" = {

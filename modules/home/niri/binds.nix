@@ -79,7 +79,7 @@
     };
 
     # Screenshots
-    "Print".action.spawn = [
+    "Mod+P".action.spawn = [
       "noctalia"
       "msg"
       "screenshot-region"

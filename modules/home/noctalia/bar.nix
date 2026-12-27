@@ -19,6 +19,7 @@
         "color-picker"
         "calculator"
         "localsend"
+        "screen-recorder"
       ];
       end = [
         "network"
@@ -38,6 +39,7 @@
       calculator.type = "samuelskovbakke/calculator-plus:widget";
       nixos-updates.type = "dmopp/nixos-updates:updates";
       localsend.type = "0rgl/localsend-plus:widget";
+      screen-recorder.type = "noctalia/screen_recorder:recorder";
 
       # Built-in widgets (type defaults to the instance name)
       sysmon.show_cpu_cores = true;

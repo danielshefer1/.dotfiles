@@ -7,5 +7,6 @@
     (import ./pkgs/localsend-controller.nix pkgs) # 0rgl/localsend-plus
     zenity # 0rgl/localsend-plus file pickers
     wl-clipboard # 0rgl/localsend-plus clipboard sends
+    slurp # noctalia/screen_recorder region picker
   ];
 }
