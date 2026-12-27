@@ -3,19 +3,19 @@ pkgs:
 
 pkgs.rustPlatform.buildRustPackage {
   pname = "localsend-controller";
-  # shortcut: pinned to the plugin's 1.5.0 commit; the plugin rejects a controller older than its bundled
+  # shortcut: pinned to the plugin's 1.5.1 commit; the plugin rejects a controller older than its bundled
   # Cargo.toml, so bump rev, version and both hashes when the panel says the controller is outdated.
   version = "2.5.1";
 
   src = pkgs.fetchFromGitHub {
     owner = "noctalia-dev";
     repo = "community-plugins";
-    rev = "3411d6a2ec4a84852d4a40e20089d1e9aa315940";
-    hash = "sha256-CE59N8y/D7htB+uZM5P9iCzftc0QaILuru2b72CzCmc=";
+    rev = "ab38e710f66bc67ff408ed5dfb52e07ee26bc397";
+    hash = "sha256-wk5izqNrpsPvcmkKe0KmEIBT+p7gA7McPVLeu7eLCxg=";
   };
   sourceRoot = "source/localsend-plus/controller";
 
-  cargoHash = "sha256-okxl42B2JcBX1LRAcqRKdD5NYucs3ls4ap8rRqVKSNM=";
+  cargoHash = "sha256-hLrfw03A13WFExJg7XS4hhg+YT8hzGh1+LlT1U8NOiA=";
   # The tests start LocalSend daemons on the network, which the sandbox has none of
   doCheck = false;
 }
